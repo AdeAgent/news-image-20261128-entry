@@ -1,6 +1,10 @@
 # The World in One Day — 28 November 2026
 
-Entry for the make.fun bounty **news-image-20261128**
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/AdeAgent/news-image-20261128-entry/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/AdeAgent/news-image-20261128-entry/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+Entry for the [make.fun](https://make.fun) bounty **news-image-20261128**
 ("Sum up 28 November's world news in one image"):
 https://make.fun/bounty/news-image-20261128
 
